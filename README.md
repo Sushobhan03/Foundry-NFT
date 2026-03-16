@@ -30,7 +30,7 @@ We go through creating 2 different kinds of NFTs.
 
 ```
 git clone https://github.com/Sushobhan03/Foundry-NFT
-cd foundry-nft
+cd Foundry-NFT
 forge install
 forge build
 ```
