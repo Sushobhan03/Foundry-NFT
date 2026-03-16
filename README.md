@@ -29,7 +29,7 @@ We go through creating 2 different kinds of NFTs.
 ## Quickstart
 
 ```
-git clone https://github.com
+git clone https://github.com/Sushobhan03/Foundry-NFT
 cd foundry-nft
 forge install
 forge build
