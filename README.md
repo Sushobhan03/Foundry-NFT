@@ -162,15 +162,15 @@ To get the base64 of an image, you can use the following command:
 
 ```
 
-echo "data:image/svg+xml;base64,$(base64 -i ./images/dynamicNft/happy.svg)"
+echo "data:image/svg+xml;base64,$(base64 -i ./img/happySVG.svg)"
 
 ```
 
-Then, you can get the base64 encoding of the json object by placing the imageURI into `happy_image_uri.json` then running:
+Then, you can get the base64 encoding of the json object by placing the imageURI into `happySVG.json` then running:
 
 ```
 
-echo "data:application/json;base64,$(base64 -i ./images/dynamicNft/happy_image_uri.json)"
+echo "data:application/json;base64,$(base64 -i ./img/happySVG.json)"
 
 ```
 
